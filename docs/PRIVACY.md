@@ -1,7 +1,7 @@
 # SuperBrain Privacy Policy
 
 **Last updated:** 2026-07-31  
-**Applies to:** the `djbclark/superbrain` fork of SuperBrain (self-hosted YouTube / content analysis software) and its use of YouTube API Services.
+**Applies to:** the `frdminc/superbrain` fork of SuperBrain (self-hosted YouTube / content analysis software) and its use of YouTube API Services.
 
 This privacy policy is provided so that users of this API client can understand what information is accessed, stored, and used when SuperBrain connects to YouTube. It is intended to satisfy YouTube API Services Developer Policy requirements for a clear privacy policy.
 
@@ -83,12 +83,12 @@ SuperBrain is not directed at children under 13, and operators should not use it
 
 ## Changes to this policy
 
-We may update this privacy policy in the `djbclark/superbrain` repository. The “Last updated” date at the top will change when we do. Continued use of YouTube-connected features after an update constitutes acceptance of the revised policy for those features.
+We may update this privacy policy in the `frdminc/superbrain` repository. The “Last updated” date at the top will change when we do. Continued use of YouTube-connected features after an update constitutes acceptance of the revised policy for those features.
 
 ## Contact
 
 For privacy questions about this fork, open an issue on the public repository:
 
-[https://github.com/djbclark/superbrain/issues](https://github.com/djbclark/superbrain/issues)
+[https://github.com/frdminc/superbrain/issues](https://github.com/frdminc/superbrain/issues)
 
 Or contact the repository owner via GitHub: [https://github.com/djbclark](https://github.com/djbclark)

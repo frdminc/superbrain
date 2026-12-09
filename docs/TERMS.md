@@ -1,10 +1,10 @@
 # SuperBrain Terms of Service
 
 **Last updated:** 2026-07-31  
-**Applies to:** the `djbclark/superbrain` fork of SuperBrain and its YouTube API Services integration.
+**Applies to:** the `frdminc/superbrain` fork of SuperBrain and its YouTube API Services integration.
 
 These Terms of Service (“Terms”) govern use of SuperBrain software obtained from
-[https://github.com/djbclark/superbrain](https://github.com/djbclark/superbrain)
+[https://github.com/frdminc/superbrain](https://github.com/frdminc/superbrain)
 and related YouTube-connected features (including OAuth authorization and
 category playlist sync). By installing, running, or authorizing SuperBrain to
 access your YouTube account, you agree to these Terms and to the
@@ -96,6 +96,6 @@ constitutes acceptance of the revised Terms for those features.
 ## 10. Contact
 
 Questions: open an issue at
-[https://github.com/djbclark/superbrain/issues](https://github.com/djbclark/superbrain/issues)
+[https://github.com/frdminc/superbrain/issues](https://github.com/frdminc/superbrain/issues)
 or contact the repository owner via
 [https://github.com/djbclark](https://github.com/djbclark).

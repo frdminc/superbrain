@@ -7,12 +7,12 @@ Public legal URLs for quota / audit forms:
 
 | Document | URL |
 |----------|-----|
-| Compliance landing (YouTube attribution + legal links) | https://djbclark.github.io/superbrain/youtube-api-compliance.html **or** raw HTML below |
-| Privacy Policy | https://github.com/djbclark/superbrain/blob/main/docs/PRIVACY.md |
-| Terms of Service | https://github.com/djbclark/superbrain/blob/main/docs/TERMS.md |
-| Raw privacy | https://raw.githubusercontent.com/djbclark/superbrain/main/docs/PRIVACY.md |
-| Raw terms | https://raw.githubusercontent.com/djbclark/superbrain/main/docs/TERMS.md |
-| Raw compliance HTML | https://raw.githubusercontent.com/djbclark/superbrain/main/docs/youtube-api-compliance.html |
+| Compliance landing (YouTube attribution + legal links) | https://frdminc.github.io/superbrain/youtube-api-compliance.html **or** raw HTML below |
+| Privacy Policy | https://github.com/frdminc/superbrain/blob/main/docs/PRIVACY.md |
+| Terms of Service | https://github.com/frdminc/superbrain/blob/main/docs/TERMS.md |
+| Raw privacy | https://raw.githubusercontent.com/frdminc/superbrain/main/docs/PRIVACY.md |
+| Raw terms | https://raw.githubusercontent.com/frdminc/superbrain/main/docs/TERMS.md |
+| Raw compliance HTML | https://raw.githubusercontent.com/frdminc/superbrain/main/docs/youtube-api-compliance.html |
 
 > If GitHub Pages is not enabled on the fork, open the raw compliance HTML in a
 > browser (or use the blob URLs) for screenshots. Enabling Pages for `/docs` is

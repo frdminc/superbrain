@@ -18,15 +18,15 @@ boundary, and the next safe actions.
   — local `~/.superbrain-server` deploy/backfill extras are in a clearly marked
   section at the bottom of that doc
 - Contribution roadmap:
-  [fork issue #3](https://github.com/djbclark/superbrain/issues/3)
+  [fork issue #3](https://github.com/frdminc/superbrain/issues/3)
 - Proposed YouTube end state:
-  [fork issue #4](https://github.com/djbclark/superbrain/issues/4) and
+  [fork issue #4](https://github.com/frdminc/superbrain/issues/4) and
   [upstream proposal #6](https://github.com/sidinsearch/superbrain/issues/6)
 - API quota instrumentation and optimization:
-  [fork issue #5](https://github.com/djbclark/superbrain/issues/5)
+  [fork issue #5](https://github.com/frdminc/superbrain/issues/5)
 - Production and multi-user work:
-  [fork issue #1](https://github.com/djbclark/superbrain/issues/1) and
-  [fork issue #2](https://github.com/djbclark/superbrain/issues/2)
+  [fork issue #1](https://github.com/frdminc/superbrain/issues/1) and
+  [fork issue #2](https://github.com/frdminc/superbrain/issues/2)
 - Sensitive quota-form supplement, for agents authorized to read the private
   companion repository:
   [`djbclark/site-private` private supplement](https://github.com/djbclark/site-private/blob/master/memory/reference_superbrain_youtube_api_quota_form.md)

@@ -37,8 +37,8 @@ shot() {
 # Prefer local HTML for reliable capture; GitHub blob pages also work when online.
 COMPLIANCE="file://$ROOT/docs/youtube-api-compliance.html"
 shot "01-homepage-compliance.png" "$COMPLIANCE"
-shot "02-privacy-policy.png" "https://github.com/djbclark/superbrain/blob/main/docs/PRIVACY.md"
-shot "03-terms-of-service.png" "https://github.com/djbclark/superbrain/blob/main/docs/TERMS.md"
+shot "02-privacy-policy.png" "https://github.com/frdminc/superbrain/blob/main/docs/PRIVACY.md"
+shot "03-terms-of-service.png" "https://github.com/frdminc/superbrain/blob/main/docs/TERMS.md"
 shot "05-oauth-revoke-hint.png" "https://myaccount.google.com/permissions"
 
 echo "Manual captures still needed:"

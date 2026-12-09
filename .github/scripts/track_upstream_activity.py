@@ -18,7 +18,7 @@ from typing import Any
 
 
 API_ROOT = "https://api.github.com"
-ROADMAP_URL = "https://github.com/djbclark/superbrain/issues/3"
+ROADMAP_URL = "https://github.com/frdminc/superbrain/issues/3"
 SELF_LOGINS = {"djbclark"}
 BIOME_BRANCH = "prep/biome-tooling"
 STALE_AFTER = timedelta(days=3)
@@ -176,11 +176,11 @@ def collect_issue(client: GitHubClient, spec: dict[str, Any]) -> dict[str, Any]:
 def collect_snapshot(client: GitHubClient) -> dict[str, Any]:
     encoded_branch = urllib.parse.quote(BIOME_BRANCH, safe="")
     biome_branch_ready = client.exists(
-        f"/repos/djbclark/superbrain/branches/{encoded_branch}"
+        f"/repos/frdminc/superbrain/branches/{encoded_branch}"
     )
     biome_pulls = client.get(
         "/repos/sidinsearch/superbrain/pulls"
-        "?state=all&head=djbclark%3Aprep%2Fbiome-tooling&sort=created&direction=desc&per_page=1"
+        "?state=all&head=frdminc%3Aprep%2Fbiome-tooling&sort=created&direction=desc&per_page=1"
     )
     pulls = [collect_pull(client, spec) for spec in TRACKED_PULLS]
     if biome_pulls:
